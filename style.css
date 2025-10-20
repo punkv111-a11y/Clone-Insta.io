@@ -1,0 +1,225 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa;
+    color: #262626;
+    margin: 0;
+}
+
+a {
+    color: #0095f6;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 935px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #dbdbdb;
+    padding: 10px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 29px;
+}
+
+.search-bar input {
+    width: 215px;
+    height: 28px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    padding: 3px 10px;
+    background-color: #fafafa;
+}
+
+.nav a {
+    margin-left: 20px;
+}
+
+.main {
+    padding: 20px 0;
+}
+
+.stories {
+    display: flex;
+    padding: 10px 0;
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    margin-bottom: 20px;
+}
+
+.story {
+    text-align: center;
+    margin: 0 10px;
+}
+
+.story img {
+    border-radius: 50%;
+    border: 2px solid #c7c7c7;
+}
+
+.posts {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.post-header img {
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.post-image img {
+    width: 100%;
+}
+
+.post-footer {
+    padding: 10px;
+}
+
+.post-actions span {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.post-likes {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.post-caption {
+    margin: 5px 0;
+}
+
+.post-comments {
+    margin: 5px 0;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 40px;
+    text-align: center;
+    width: 350px;
+}
+
+.login-box .logo {
+    margin-bottom: 20px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup-box {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 20px;
+    text-align: center;
+    width: 350px;
+    margin-top: 10px;
+}
+
+.profile-header {
+    display: flex;
+    margin-bottom: 40px;
+}
+
+.profile-picture {
+    margin-right: 40px;
+}
+
+.profile-picture img {
+    border-radius: 50%;
+}
+
+.profile-info {
+    flex-grow: 1;
+}
+
+.profile-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-title h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.edit-profile-button {
+    margin-left: 20px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.profile-stats ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.profile-stats li {
+    margin-right: 40px;
+}
+
+.profile-bio {
+    margin-top: 20px;
+}
+
+.post-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.post-item img {
+    width: 100%;
+}
